@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clover Cash Log vs counting the drawer: what Cash Log does and does not do</title>
+<meta name="description" content="Clover's Cash Log lists every cash movement, but it does not count the drawer or tell you what should be in it. What Cash Log shows, what it leaves out, and how to use it for a drawer count.">
+<link rel="canonical" href="https://agent-atlas.co/cash-count/guides/clover-cash-log-vs-counting-the-drawer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cash Count">
+<meta property="og:title" content="Clover Cash Log vs counting the drawer: what Cash Log does and does not do">
+<meta property="og:description" content="Clover's Cash Log lists every cash movement, but it does not count the drawer or tell you what should be in it. What Cash Log shows, what it leaves out, and how to use it for a drawer count.">
+<meta property="og:url" content="https://agent-atlas.co/cash-count/guides/clover-cash-log-vs-counting-the-drawer/">
+<link rel="icon" href="../../assets/icon.png" type="image/png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon.png" alt="">Cash Count</a>
+  <nav aria-label="Main">
+    <a href="../../tools/cash-drawer-calculator/">Drawer calculator</a>
+    <a href="../../tools/cash-drawer-count-sheet/">Count sheet</a>
+    <a href="../">Guides</a>
+  </nav>
+</div></header>
+
+<main><div class="wrap">
+<article>
+  <h1>Clover Cash Log vs counting the drawer</h1>
+  <p class="lead">Clover devices come with Cash Log preinstalled, and it is easy to assume it balances the drawer. It does not.
+    Cash Log is a list of cash movements. Counting the drawer means comparing that activity with the cash you
+    actually have. Here is what Cash Log gives you, what it leaves out, and how to use it at close.</p>
+
+  <h2>What Cash Log shows</h2>
+  <p>Open Cash Log on the device and you get one line per cash event, newest first, with five columns:</p>
+  <table>
+    <thead><tr><th>Column</th><th>What it holds</th></tr></thead>
+    <tbody>
+      <tr><td>Date</td><td>Time and date of the event</td></tr>
+      <tr><td>Event</td><td><strong>Transaction</strong> for a cash sale or a cash refund, <strong>Adjustment</strong> for cash
+        added to or removed from the drawer, <strong>Open</strong> for opening the drawer with no sale</td></tr>
+      <tr><td>Amount</td><td>Positive when cash went in, negative (in red) when it came out</td></tr>
+      <tr><td>Reason</td><td>The order ID for a transaction, or the reason typed at the register for an adjustment or open</td></tr>
+      <tr><td>Employee</td><td>Who was signed in</td></tr>
+    </tbody>
+  </table>
+  <p>That is genuinely useful. A manual refund, a paid out for supplies and a no-sale all show up with a name and a
+    reason, so you can trace what happened.</p>
+
+  <h2>What Cash Log does not do</h2>
+  <ul>
+    <li><strong>No count.</strong> There is nowhere to enter the bills and coins in the drawer.</li>
+    <li><strong>No starting cash.</strong> It does not know the float you started the day with.</li>
+    <li><strong>No expected cash or total.</strong> It lists the movements but does not add them up for a period.</li>
+    <li><strong>No over or short</strong>, and so no history of over and short by day or by person.</li>
+    <li><strong>No drawer column.</strong> In the version we checked, the list does not show which register each event
+      was on, which makes it hard to use when you run more than one drawer.</li>
+  </ul>
+
+  <h2>Using Cash Log for a drawer count</h2>
+  <ol>
+    <li>Write down the starting cash for the drawer.</li>
+    <li>In Cash Log, find every event since the last count. Add up the amounts: Transactions (sales in, refunds out)
+      and Adjustments (cash added in, cash removed out). Open events have no amount.</li>
+    <li><strong>Expected cash</strong> = starting cash + that total.</li>
+    <li>Count the drawer by bill and coin, and compare: counted minus expected is over (plus) or short (minus).</li>
+  </ol>
+  <p>The <a href="../../tools/cash-drawer-calculator/">drawer calculator</a> does steps 3 and 4 for you, and the
+    <a href="../../tools/cash-drawer-count-sheet/">count sheet</a> has a line for each figure.</p>
+
+  <h2>Where the Cash Log method gets tricky</h2>
+  <ul>
+    <li><strong>Busy days.</strong> Adding up a long list by hand is where mistakes creep in. A miscounted list looks
+      exactly like a short drawer.</li>
+    <li><strong>More than one register.</strong> Without a device column you need another report to split the activity
+      by drawer.</li>
+    <li><strong>Cash back on debit cards.</strong> Cash back leaves the drawer during a card payment. We have not
+      confirmed whether Cash Log lists it, so if you offer cash back, check it against your payments report.</li>
+    <li><strong>Cash that moved without being recorded.</strong> If someone paid a vendor without using the register,
+      Cash Log cannot show it. See <a href="../paid-in-vs-paid-out-on-clover/">paid in vs paid out on Clover</a>.</li>
+  </ul>
+
+  <h2>So which do you need?</h2>
+  <p>Both. Cash Log is the record of what Clover saw. The count is the check that the cash matches it. Keep using Cash
+    Log to trace a difference, and count the drawer every close.</p>
+  <p>Next: <a href="../how-to-count-a-cash-drawer-on-clover/">How to count a cash drawer on Clover</a>, step by step.</p>
+
+  <div class="note"><strong>Skip the adding up.</strong> Cash Count, our Clover app, reads the same Clover cash activity
+    for each drawer, adds it to your starting cash and shows the expected cash line by line. You count, and it shows
+    over or short and keeps the history. It comes to the Clover App Market in early 2027.
+    <a href="../../">See Cash Count</a>.</div>
+</article>
+</div></main>
+
+<footer class="site"><div class="wrap">
+  <p>Cash Count is made by Agent Atlas LLC. Questions: <a href="mailto:support@agent-atlas.co">support@agent-atlas.co</a></p>
+  <p>Cash Count is not made or endorsed by Clover Network, LLC. Clover is a trademark of Clover Network, LLC.</p>
+</div></footer>
+</body>
+</html>

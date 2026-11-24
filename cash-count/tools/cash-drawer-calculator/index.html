@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free cash drawer calculator: count bills and coins, see over or short</title>
+<meta name="description" content="Free cash drawer calculator. Count bills, coins and rolls, work out expected cash from sales, refunds, paid-ins and paid-outs, and see whether the drawer is over or short. Works for Clover and any register.">
+<link rel="canonical" href="https://agent-atlas.co/cash-count/tools/cash-drawer-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cash Count">
+<meta property="og:title" content="Free cash drawer calculator: count bills and coins, see over or short">
+<meta property="og:description" content="Free cash drawer calculator. Count bills, coins and rolls, work out expected cash from sales, refunds, paid-ins and paid-outs, and see whether the drawer is over or short. Works for Clover and any register.">
+<meta property="og:url" content="https://agent-atlas.co/cash-count/tools/cash-drawer-calculator/">
+<link rel="icon" href="../../assets/icon.png" type="image/png">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:700px){.calc{grid-template-columns:1fr}}
+.row{display:grid;grid-template-columns:1fr 96px 92px;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid #eef0f2}
+.row.money{grid-template-columns:1fr 140px}
+.row label{font-weight:600}
+.row output{text-align:right;font-variant-numeric:tabular-nums}
+input{width:100%;min-height:44px;padding:8px 10px;font:inherit;border:1px solid #8a949e;border-radius:8px;text-align:right;font-variant-numeric:tabular-nums}
+h3.sub{margin:14px 0 4px;font-size:1rem;color:#46505a}
+.sum{display:flex;justify-content:space-between;font-weight:700;padding:10px 0 0;font-variant-numeric:tabular-nums}
+.result{font-size:1.6rem;font-weight:800;margin:0 0 6px}
+.result.short{color:#a4161a}.result.over{color:#8a5a00}.result.even{color:#0b6b3a}
+.results td.num{font-variant-numeric:tabular-nums}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.actions button{min-height:46px;padding:10px 18px;font:inherit;font-weight:700;border-radius:10px;border:2px solid #0b6b3a;background:#fff;color:#0b6b3a;cursor:pointer}
+@media print{header.site,footer.site,.actions,.noprint{display:none}body{background:#fff}.card{border:0;padding:0}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon.png" alt="">Cash Count</a>
+  <nav aria-label="Main">
+    <a href="./">Drawer calculator</a>
+    <a href="../cash-drawer-count-sheet/">Count sheet</a>
+    <a href="../../guides/">Guides</a>
+  </nav>
+</div></header>
+
+<main><div class="wrap">
+  <h1>Cash drawer calculator</h1>
+  <p class="lead">Count the bills and coins, enter what Clover (or any register) says came in and went out, and see
+    whether the drawer is over, short or even.</p>
+  <p class="small muted noprint">It runs in your browser. Nothing you type is sent anywhere or saved.</p>
+
+  <form id="calc" class="calc" autocomplete="off">
+    <section class="card">
+      <h2 style="margin-top:0">1. Count the drawer</h2>
+      <h3 class="sub">Bills</h3>
+      <div id="bills"></div>
+      <h3 class="sub">Coins</h3>
+      <div id="coins"></div>
+      <h3 class="sub">Rolls</h3>
+      <div id="rolls"></div>
+      <div class="row money"><label for="other">Other cash</label><input id="other" inputmode="decimal" placeholder="0.00"></div>
+      <div class="sum"><span>Counted</span><span id="counted">$0.00</span></div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0">2. Expected cash</h2>
+      <p class="small muted" style="margin-top:0">From your register's reports for the same drawer and period. Leave
+        anything that does not apply at zero.</p>
+      <div id="expectedRows"></div>
+      <div class="sum"><span>Expected</span><span id="expected">$0.00</span></div>
+
+      <h2>3. Result</h2>
+      <p id="result" class="result even" aria-live="polite">Even</p>
+      <table class="results">
+        <tr><td>Counted</td><td class="num" id="rCounted">$0.00</td></tr>
+        <tr><td>Expected</td><td class="num" id="rExpected">$0.00</td></tr>
+        <tr><td><label for="float">Float to leave for the next shift</label></td><td class="num" style="width:140px"><input id="float" inputmode="decimal" placeholder="0.00"></td></tr>
+        <tr class="total"><td>Deposit (counted minus float)</td><td class="num" id="deposit">$0.00</td></tr>
+      </table>
+      <div class="actions">
+        <button type="button" id="print">Print this count</button>
+        <button type="button" id="reset">Clear</button>
+      </div>
+    </section>
+  </form>
+
+  <section class="noprint">
+    <h2>How the math works</h2>
+    <p><strong>Expected cash</strong> = starting cash + cash sales &minus; cash refunds &minus; cash back given on card
+      payments + paid-ins &minus; paid-outs.</p>
+    <p><strong>Over or short</strong> = counted cash &minus; expected cash. A positive number is over, a negative number
+      is short.</p>
+    <p>Count only cash. If checks go in the drawer, list them separately. On Clover, a check payment opens the cash
+      drawer too, but it is not cash.</p>
+    <p>Short or over and not sure why? Read <a href="../../guides/why-is-my-clover-cash-drawer-short/">Why is my Clover
+      cash drawer short?</a> Prefer paper? Print the <a href="../cash-drawer-count-sheet/">cash drawer count sheet</a>.</p>
+
+    <div class="note"><strong>On Clover?</strong> Cash Count, our Clover app, fills in the expected cash for you from
+      your Clover sales and keeps the history. It comes to the Clover App Market in early 2027.
+      <a href="../../">Learn more</a>.</div>
+  </section>
+</div></main>
+
+<footer class="site"><div class="wrap">
+  <p>Cash Count is made by Agent Atlas LLC. Questions: <a href="mailto:support@agent-atlas.co">support@agent-atlas.co</a></p>
+  <p>Cash Count is not made or endorsed by Clover Network, LLC. Clover is a trademark of Clover Network, LLC.</p>
+</div></footer>
+<script src="calculator.js"></script>
+</body>
+</html>

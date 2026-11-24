@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>End of day cash reconciliation for restaurants: a nightly routine</title>
+<meta name="description" content="A practical end of day cash reconciliation routine for restaurants and bars: server cash-outs, cash tips, tip-outs, counting each drawer, the deposit, the float and the log.">
+<link rel="canonical" href="https://agent-atlas.co/cash-count/guides/end-of-day-cash-reconciliation-for-restaurants/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cash Count">
+<meta property="og:title" content="End of day cash reconciliation for restaurants: a nightly routine">
+<meta property="og:description" content="A practical end of day cash reconciliation routine for restaurants and bars: server cash-outs, cash tips, tip-outs, counting each drawer, the deposit, the float and the log.">
+<meta property="og:url" content="https://agent-atlas.co/cash-count/guides/end-of-day-cash-reconciliation-for-restaurants/">
+<link rel="icon" href="../../assets/icon.png" type="image/png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon.png" alt="">Cash Count</a>
+  <nav aria-label="Main">
+    <a href="../../tools/cash-drawer-calculator/">Drawer calculator</a>
+    <a href="../../tools/cash-drawer-count-sheet/">Count sheet</a>
+    <a href="../">Guides</a>
+  </nav>
+</div></header>
+
+<main><div class="wrap">
+<article>
+  <h1>End of day cash reconciliation for restaurants</h1>
+  <p class="lead">Restaurants handle cash in more places than a shop does: the house drawer, the bar, servers holding
+    cash from their tables, cash tips and tip-outs. End of day reconciliation pulls all of that back to one question:
+    does the cash match what was rung in? Here is a nightly routine that takes 15 to 20 minutes.</p>
+
+  <h2>What reconciliation means here</h2>
+  <p>For each drawer, you compare the cash counted with the cash expected from your POS records, write down the
+    difference, pull the deposit and leave the float for tomorrow. Card payments settle through your processor on their
+    own. On Clover, the Closeout button settles the card batch; it does not count your cash.</p>
+
+  <h2>Before you start: decide how cash flows</h2>
+  <p>Write these down once, so every closing manager does it the same way:</p>
+  <ul>
+    <li><strong>Who holds cash during service.</strong> One house drawer, a drawer per bartender, or servers holding
+      their own bank and cashing out at the end.</li>
+    <li><strong>How card tips are paid.</strong> In cash from the drawer each night, or through payroll. Cash from the
+      drawer is the most common cause of a "short" drawer that is not short at all.</li>
+    <li><strong>The float.</strong> A fixed amount per drawer, for example $200, made up the same way every night.</li>
+    <li><strong>Your limit.</strong> The difference, for example $5, past which the closer must write a note.</li>
+  </ul>
+
+  <h2>The nightly routine</h2>
+  <h3>1. Close out servers and bartenders</h3>
+  <p>Each server closes their open checks and cashes out. If servers hold their own cash, they hand in the cash sales
+    they owe the house. If card tips are paid in cash tonight, pay them now and record each payout on the register as
+    cash removed, with "tips" as the reason, so the drawer is not short by the tips.</p>
+
+  <h3>2. Wait for the last sale and check devices</h3>
+  <p>Count after the last check is closed. If a Clover device took payments while it was offline, make sure it has
+    reconnected, or those sales are missing from your figures.</p>
+
+  <h3>3. Count each drawer</h3>
+  <p>Take each drawer somewhere quiet, ideally with a second person. Count by bill and coin, twice. Set checks and gift
+    certificates aside: they are not cash. The <a href="../../tools/cash-drawer-count-sheet/">printable count sheet</a>
+    has a line for each.</p>
+
+  <h3>4. Work out the expected cash</h3>
+  <div class="card"><p style="margin:0"><strong>Expected cash</strong> = starting cash + cash sales &minus; cash refunds
+    &minus; cash back on card payments + cash added &minus; cash removed</p></div>
+  <p>Use the same drawer and the same time window as the count. Card tips paid out in cash count as cash removed only
+    if they were recorded. The <a href="../../tools/cash-drawer-calculator/">drawer calculator</a> does the math.</p>
+
+  <h3>5. Record over or short</h3>
+  <p>Counted minus expected. Write it down with the date, drawer, who counted and who checked, and a note if it is past
+    your limit. If it is off, check the usual causes before anything else:
+    <a href="../why-is-my-clover-cash-drawer-short/">why is my Clover cash drawer short?</a></p>
+
+  <h3>6. Pull the deposit and reset the float</h3>
+  <p>Make up tomorrow's float from the drawer, the same amount every night, with enough small bills and coin to open.
+    Everything else is the deposit: <strong>deposit = counted cash &minus; float</strong>. Bag it with a deposit slip
+    and the count sheet, and lock it in the safe.</p>
+
+  <h3>7. Keep the log</h3>
+  <p>One line per drawer per night: date, drawer, counted, expected, over or short, deposit, float, counted by, checked
+    by, note. A month of this tells you more than any single count: which drawer, which night and which closer tend to
+    be off.</p>
+
+  <h2>Restaurant-specific traps</h2>
+  <ul>
+    <li><strong>Voids and comps do not move cash.</strong> They change sales, not the drawer. If a cash sale was voided
+      after the cash went in, the drawer will look over.</li>
+    <li><strong>Split checks.</strong> When a check is paid part cash, part card, only the cash part goes in the drawer.</li>
+    <li><strong>The bar.</strong> If the bar rings on its own device but stores cash in the house drawer (or the other
+      way round), one drawer goes over and the other short by the same amount.</li>
+    <li><strong>Cash tips left on the table.</strong> These usually never touch the drawer. Keep them out of it, or
+      the drawer looks over.</li>
+    <li><strong>After-midnight sales.</strong> If you close at 2am, make sure your "day" in the reports runs to your
+      close, not to midnight.</li>
+  </ul>
+
+  <h2>Once a week</h2>
+  <p>Match each deposit in the log to the bank statement. A deposit that is short at the bank but was right on the
+    count sheet points to the trip between the safe and the bank, not to the drawer.</p>
+
+  <div class="note"><strong>Make the nightly close faster.</strong> Cash Count, our Clover app, works out the expected
+    cash for every drawer from your Clover sales, refunds and cash added or removed, shows over or short as the closer
+    counts, and emails you a summary each morning. It comes to the Clover App Market in early 2027.
+    <a href="../../">See Cash Count</a>.</div>
+</article>
+</div></main>
+
+<footer class="site"><div class="wrap">
+  <p>Cash Count is made by Agent Atlas LLC. Questions: <a href="mailto:support@agent-atlas.co">support@agent-atlas.co</a></p>
+  <p>Cash Count is not made or endorsed by Clover Network, LLC. Clover is a trademark of Clover Network, LLC.</p>
+</div></footer>
+</body>
+</html>
