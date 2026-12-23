@@ -1126,12 +1126,12 @@
       if (name.length < 2) return fail("Please add your name.");
       if (via() === "text") {
         const digits = String(data.get("phone") || "").replace(/\D/g, "");
-        if (digits.length < 10) return fail("Please add a mobile number we can text back.");
-        if (!data.get("sms_ok")) return fail("Please tick the box so we're allowed to text you.");
+        if (digits.length < 10) return fail("Please add a mobile number I can text back.");
+        if (!data.get("sms_ok")) return fail("Please tick the box so I'm allowed to text you.");
         data.delete("email");
       } else {
         const email = String(data.get("email") || "").trim();
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail("Please add an email address we can reply to.");
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail("Please add an email address I can reply to.");
         data.delete("phone");
         data.delete("sms_ok");
       }
@@ -1144,7 +1144,7 @@
         });
         if (!res.ok) throw new Error(String(res.status));
         contact.hidden = true;
-        doneText.textContent = `Thanks, ${name.split(" ")[0]}. One of us will ${via() === "text" ? "text" : "email"} you back soon.`;
+        doneText.textContent = `Thanks, ${name.split(" ")[0]}. I'll ${via() === "text" ? "text" : "email"} you back soon.`;
         done.hidden = false;
       } catch (_) {
         fail("That didn't go through. Try again in a minute, or use the booking button instead.");

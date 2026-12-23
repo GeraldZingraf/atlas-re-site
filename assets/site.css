@@ -931,6 +931,9 @@ html:has(dialog[open]) { overflow: hidden; }
 .person h3 { font: 600 20px/1.2 var(--sans); letter-spacing: -.01em; }
 .person .mono-label { display: block; margin-top: 6px; }
 .person p { margin-top: 10px; color: var(--muted); }
+/* One person: a larger portrait beside the bio */
+.people.solo .person { grid-template-columns: 108px 1fr; gap: 20px; }
+.people.solo .portrait { width: 96px; height: 96px; }
 
 /* ---------- FAQ ---------- */
 .faq-list { margin-top: 36px; border-top: 1px solid var(--faint); }
@@ -1036,6 +1039,8 @@ html:has(dialog[open]) { overflow: hidden; }
   }
   .atlas { right: -6%; bottom: -8%; height: 100%; }
   .who, .faq, .cta { padding-top: 136px; }
+  .people.solo .person { grid-template-columns: 172px 1fr; gap: 28px; align-items: center; }
+  .people.solo .portrait { width: 160px; height: 160px; }
   .cta { min-height: 88vh; display: flex; flex-direction: column; justify-content: center; padding-bottom: 136px; }
   .foot { padding: 40px; }
 }
