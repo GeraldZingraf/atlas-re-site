@@ -290,7 +290,8 @@ section { scroll-margin-top: calc(var(--nav-h) + 8px); }
 
 /* ---------- The three phases, left to right ---------- */
 .how-stage { position: relative; padding-top: 190px; padding-bottom: 132px; }
-.phases { position: relative; z-index: 3; max-width: 1160px; margin: 48px auto 0; }
+.steps { padding: 96px var(--gutter) 104px; border-top: 1px solid var(--faint); }
+.phases { position: relative; z-index: 3; max-width: 1160px; margin: 0 auto; }
 .phases-title { text-align: center; font: 400 clamp(30px, 4.6vw, 44px)/1.1 var(--serif); }
 .phase-row { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 34px; counter-reset: phase; }
 .phase {
@@ -321,7 +322,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 8px); }
   border: 1.5px solid var(--brass); color: var(--brass); font-size: 12px; letter-spacing: 0;
 }
 .phase:first-child .phase-step span { background: var(--brass); color: var(--ink); }
-.phase h4 { margin: 14px 0 0; font: 400 30px/1.05 var(--serif); }
+.phase h3 { margin: 14px 0 0; font: 400 30px/1.05 var(--serif); }
 .phase dl { margin: 14px 0 0; display: grid; gap: 12px; flex: 1; }
 .phase dl div { padding-top: 12px; border-top: 1px solid var(--faint); }
 .phase dt { font: 600 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--sea); }

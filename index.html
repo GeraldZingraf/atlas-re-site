@@ -28,8 +28,8 @@
 <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/atlas-figure.png" as="image">
-<link rel="stylesheet" href="/assets/site.css?v=20261223b">
-<script src="/assets/site.js?v=20261223b" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=20261223c">
+<script src="/assets/site.js?v=20261223c" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -117,28 +117,6 @@
     </div>
   </section>
 
-  <!-- 2b. Case study. The company is never named. Same numbers as the sales deck. -->
-  <section class="proof case band" id="results" aria-labelledby="results-title">
-    <div class="proof-wrap">
-      <p class="mono-label">Case study</p>
-      <h2 id="results-title">What we did for a <span style="white-space:nowrap">30-person</span> company.</h2>
-      <p class="proof-lede">We led this from the inside, as part of the company's own team.</p>
-      <ul class="stats three" aria-label="Case study results">
-        <li><b>65 hours</b><span>of work a month, now done by AI</span></li>
-        <li><b>$20,500</b><span>a year in software subscriptions, gone</span></li>
-        <li><b>43</b><span>AI workflows built</span></li>
-      </ul>
-      <h3 class="built-title">Paid tools replaced</h3>
-      <ul class="built">
-        <li><h4>Company wiki</h4><p><b>$8,400</b> a year</p></li>
-        <li><h4>Password manager</h4><p><b>$7,400</b> a year</p></li>
-        <li><h4>Voice transcription</h4><p><b>$3,200</b> a year</p></li>
-        <li><h4>E-signature</h4><p><b>$1,500</b> a year</p></li>
-      </ul>
-      <p class="proof-note">Hours are our estimate of the time the same work takes by hand.</p>
-    </div>
-  </section>
-
   <!-- 2. How it works: the deck -->
   <section class="how band" id="how-it-works" aria-labelledby="how-title">
     <div class="how-stage">
@@ -223,13 +201,38 @@
     <p class="deck-hint" aria-hidden="true"><span class="desk">← → keys or the arrows · click or drag the stickers</span><span class="touch">swipe the card · tap the stickers</span></p>
     </div>
 
-    <!-- The three phases, left to right -->
-    <div class="phases" aria-labelledby="phases-title">
-      <h3 class="phases-title" id="phases-title">Three steps. Stop after any of them.</h3>
+  </section>
+
+  <!-- 2b. Case study. The company is never named. Same numbers as the sales deck. -->
+  <section class="proof case band" id="results" aria-labelledby="results-title">
+    <div class="proof-wrap">
+      <p class="mono-label">Case study</p>
+      <h2 id="results-title">What we did for a <span style="white-space:nowrap">30-person</span> company.</h2>
+      <p class="proof-lede">We led this from the inside, as part of the company's own team.</p>
+      <ul class="stats three" aria-label="Case study results">
+        <li><b>65 hours</b><span>of work a month, now done by AI</span></li>
+        <li><b>$20,500</b><span>a year in software subscriptions, gone</span></li>
+        <li><b>43</b><span>AI workflows built</span></li>
+      </ul>
+      <h3 class="built-title">Paid tools replaced</h3>
+      <ul class="built">
+        <li><h4>Company wiki</h4><p><b>$8,400</b> a year</p></li>
+        <li><h4>Password manager</h4><p><b>$7,400</b> a year</p></li>
+        <li><h4>Voice transcription</h4><p><b>$3,200</b> a year</p></li>
+        <li><h4>E-signature</h4><p><b>$1,500</b> a year</p></li>
+      </ul>
+      <p class="proof-note">Hours are our estimate of the time the same work takes by hand.</p>
+    </div>
+  </section>
+
+  <!-- 2c. The three phases, left to right -->
+  <section class="steps band" id="steps" aria-labelledby="phases-title">
+    <div class="phases">
+      <h2 class="phases-title" id="phases-title">Three steps. Stop after any of them.</h2>
       <ol class="phase-row">
         <li class="phase">
           <p class="phase-step"><span>01</span>2 weeks</p>
-          <h4>The assessment</h4>
+          <h3>The assessment</h3>
           <dl>
             <div><dt>What it is</dt><dd>We set up 3 to 6 of your people in Claude, and each one does a short guided interview about how the work really gets done.</dd></div>
             <div><dt>Your time</dt><dd>About 3 hours</dd></div>
@@ -239,17 +242,17 @@
         </li>
         <li class="phase">
           <p class="phase-step"><span>02</span>If you want it</p>
-          <h4>The build</h4>
+          <h3>The build</h3>
           <dl>
             <div><dt>What it is</dt><dd>You pick from the proposal: a chief of staff, an automated workflow, a company brain, a management app, or something custom.</dd></div>
             <div><dt>Your time</dt><dd>One training session for your team</dd></div>
             <div><dt>You get</dt><dd>A working build in your own accounts, and a team that knows how to use it. You own it.</dd></div>
           </dl>
-          <p class="phase-cost">$1,000 to $5,000 <small>a build, fixed before we start. Custom tools are quoted.</small></p>
+          <p class="phase-cost">$1,000 to $5,000 <small>custom tools are quoted</small></p>
         </li>
         <li class="phase">
           <p class="phase-step"><span>03</span>Optional</p>
-          <h4>The retainer</h4>
+          <h3>The retainer</h3>
           <dl>
             <div><dt>What it is</dt><dd>We look after what we built and bring you new ideas as AI gets better.</dd></div>
             <div><dt>Your time</dt><dd>None, or one 45-minute meeting a month</dd></div>
