@@ -28,8 +28,8 @@
 <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/atlas-figure.png" as="image">
-<link rel="stylesheet" href="/assets/site.css?v=20261223">
-<script src="/assets/site.js?v=20261223" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=20261223b">
+<script src="/assets/site.js?v=20261223b" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -46,13 +46,14 @@
   <nav aria-label="Main">
     <ul class="nav-links">
       <li><a href="#how-it-works">How it works</a></li>
-      <li><a href="#founder">About</a></li>
+      <li><a href="#team">About</a></li>
+      <li><a href="#results">Results</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
   </nav>
-  <a class="btn btn-sm" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">
+  <a class="btn btn-sm" href="#contact" data-open-dialog="reach-me">
     <span class="long">Book a discovery call</span><span class="short">Book a call</span>
-    <span class="arrow" aria-hidden="true">↗</span>
+    <span class="arrow" aria-hidden="true">→</span>
   </a>
 </header>
 
@@ -78,8 +79,8 @@
       </span>
     </h1>
     <div class="hero-cta">
-      <a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">
-        Book a discovery call <span class="arrow" aria-hidden="true">↗</span>
+      <a class="btn" href="#contact" data-open-dialog="reach-me">
+        Book a discovery call <span class="arrow" aria-hidden="true">→</span>
       </a>
     </div>
 
@@ -101,30 +102,40 @@
   </section>
 
 
-  <!-- 2. The founder, and the numbers behind the work. -->
-  <section class="founder band" id="founder" aria-labelledby="founder-title">
-    <div class="founder-wrap">
-      <div class="founder-top">
-        <img class="founder-photo" src="/assets/team/gerald.webp" width="240" height="240" alt="Gerald Zingraf" decoding="async">
-        <div>
-          <p class="mono-label">Our founder</p>
-          <h2 id="founder-title">Gerald Zingraf runs on what we build.</h2>
-          <p class="founder-bio">Gerald has spent 15 years as an operator at venture-backed startups. He built AI into his own work first: his reports, his follow-ups, his meeting prep. Then he started replacing software his company used to pay for. Agent Atlas brings that to owner-run businesses.</p>
-        </div>
-      </div>
-      <ul class="stats" aria-label="Gerald's own use of AI">
+  <!-- 2. The team, and the numbers behind the work. -->
+  <section class="proof band" id="team" aria-labelledby="team-title">
+    <div class="proof-wrap">
+      <p class="mono-label">Our team</p>
+      <h2 id="team-title">We run on what we build.</h2>
+      <p class="proof-lede">We're operators, not a software company. We built AI into our own work first: our reports, our follow-ups, our meeting prep. Now we bring that to owner-run businesses.</p>
+      <ul class="stats" aria-label="Our own use of AI">
+        <li><b>15 years</b><span>as operators at venture-backed startups</span></li>
         <li><b>2,300+</b><span>AI work sessions since July, most of them run on a schedule</span></li>
-        <li><b>34</b><span>automated routines running for him today</span></li>
+        <li><b>34</b><span>automated routines running for us today</span></li>
         <li><b>47</b><span>custom AI skills, each one a job done the same way every time</span></li>
-        <li><b>$20,500</b><span>a year in software subscriptions replaced</span></li>
       </ul>
-      <h3 class="built-title">Paid tools he's replaced</h3>
+    </div>
+  </section>
+
+  <!-- 2b. Case study. The company is never named. Same numbers as the sales deck. -->
+  <section class="proof case band" id="results" aria-labelledby="results-title">
+    <div class="proof-wrap">
+      <p class="mono-label">Case study</p>
+      <h2 id="results-title">What we did for a <span style="white-space:nowrap">30-person</span> company.</h2>
+      <p class="proof-lede">We led this from the inside, as part of the company's own team.</p>
+      <ul class="stats three" aria-label="Case study results">
+        <li><b>65 hours</b><span>of work a month, now done by AI</span></li>
+        <li><b>$20,500</b><span>a year in software subscriptions, gone</span></li>
+        <li><b>43</b><span>AI workflows built</span></li>
+      </ul>
+      <h3 class="built-title">Paid tools replaced</h3>
       <ul class="built">
         <li><h4>Company wiki</h4><p><b>$8,400</b> a year</p></li>
         <li><h4>Password manager</h4><p><b>$7,400</b> a year</p></li>
         <li><h4>Voice transcription</h4><p><b>$3,200</b> a year</p></li>
         <li><h4>E-signature</h4><p><b>$1,500</b> a year</p></li>
       </ul>
+      <p class="proof-note">Hours are our estimate of the time the same work takes by hand.</p>
     </div>
   </section>
 
@@ -132,7 +143,7 @@
   <section class="how band" id="how-it-works" aria-labelledby="how-title">
     <div class="how-stage">
     <div class="stickers" aria-hidden="true">
-      <div class="sticker keep" data-fx="buzz" data-open="reach-me" data-chip="Email me"
+      <div class="sticker keep" data-fx="buzz" data-open="reach-me" data-chip="Email us"
            style="--x:11%; --y:30%; --r:-9deg; --mx:2%; --my:30px"><img class="sticker-art" src="/assets/stickers/phone.svg" alt="" width="200" height="200" draggable="false" loading="lazy"></div>
       <div class="sticker keep" data-fx="wiggle" data-open="game-atlas" data-chip="Play"
            style="--x:3%; --y:52%; --r:7deg; --mx:calc(50% - 36px); --my:22px"><img class="sticker-art" src="/assets/stickers/map.svg" alt="" width="200" height="200" draggable="false" loading="lazy"></div>
@@ -175,7 +186,7 @@
           <li class="slide" role="group" aria-roledescription="card" aria-label="2 of 6">
             <div class="full">
               <p><span class="ttl">First, a call.</span></p>
-              <p class="body">About 30 minutes with Gerald, our founder. You tell him what's eating your week, he shows you what we build, and we decide together if it's worth going further. Free.</p>
+              <p class="body">About 30 minutes. You tell us what's eating your week, we show you what we build, and we decide together if it's worth going further. Free.</p>
             </div>
           </li>
           <li class="slide" role="group" aria-roledescription="card" aria-label="3 of 6">
@@ -200,8 +211,8 @@
             <div class="full">
               <p><span class="ttl">Small on purpose.</span></p>
               <p class="body">You work with the people who build it, never a sales team.</p>
-              <a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">
-                Book a discovery call <span class="arrow" aria-hidden="true">↗</span>
+              <a class="btn" href="#contact" data-open-dialog="reach-me">
+                Book a discovery call <span class="arrow" aria-hidden="true">→</span>
               </a>
             </div>
           </li>
@@ -248,7 +259,7 @@
         </li>
       </ol>
       <div class="phases-cta">
-        <a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">Start with a discovery call <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn" href="#contact" data-open-dialog="reach-me">Start with a discovery call <span class="arrow" aria-hidden="true">→</span></a>
         <p class="fine">Rather try it on your own first? <a href="/map/">Map your month yourself</a>.</p>
       </div>
     </div>
@@ -287,8 +298,8 @@
   <!-- 4. Who you work with -->
   <section class="who split" id="who-we-are" aria-labelledby="who-title">
     <p class="mono-label">Who you work with</p>
-    <h2 id="who-title">Our first customers get the founder.</h2>
-    <p class="intro">We're taking on a small number of businesses to start. Gerald leads each one himself, from the first call through the last training session.</p>
+    <h2 id="who-title">Our first customers get our full attention.</h2>
+    <p class="intro">We're taking on a small number of businesses to start. You work with the people who build it, from the first call through the last training session.</p>
     <p class="intro">What we learn with you shapes how we work as we grow. You'll have been there first.</p>
   </section>
 
@@ -299,7 +310,7 @@
     <div class="faq-list">
       <details>
         <summary>What happens on the discovery call?</summary>
-        <p>About 30 minutes with Gerald, our founder, free. You tell him what's eating your week, he shows you what we build, and we decide together if the assessment makes sense. Nothing to install or prepare.</p>
+        <p>About 30 minutes, free. You tell us what's eating your week, we show you what we build, and we decide together if the assessment makes sense. Nothing to install or prepare.</p>
       </details>
       <details>
         <summary>Do we have to change our software?</summary>
@@ -334,10 +345,10 @@
     <h2 id="cta-title">What are you still carrying at <em>9&nbsp;p.m.</em>?</h2>
     <p>Bring one thing you'd hand off tonight if you could. We'll talk it through on the call.</p>
     <div class="hero-cta">
-      <a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">
-        Book a discovery call <span class="arrow" aria-hidden="true">↗</span>
+      <a class="btn" href="#contact" data-open-dialog="reach-me">
+        Book a discovery call <span class="arrow" aria-hidden="true">→</span>
       </a>
-      <p class="fine">Not ready to book? <button type="button" class="text-link" data-open-dialog="reach-me">Email me</button>.</p>
+      <p class="fine">Not ready to book? <button type="button" class="text-link" data-open-dialog="reach-me">Email us</button>.</p>
     </div>
   </section>
 </main>
@@ -430,7 +441,7 @@
       <p class="pop-big" data-ga-result>It all came down.</p>
       <p data-ga-sub></p>
       <div class="pop-actions">
-        <a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">Book a discovery call <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn" href="#contact" data-open-dialog="reach-me">Book a discovery call <span class="arrow" aria-hidden="true">→</span></a>
         <button type="button" class="text-link" data-ga-start>Play again</button>
       </div>
     </div>
@@ -513,7 +524,7 @@
       <p class="pop-big" data-gr-result></p>
       <p>And it never sleeps. Picture that every morning, before you're up.</p>
       <div class="pop-actions">
-        <a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">Book a discovery call <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn" href="#contact" data-open-dialog="reach-me">Book a discovery call <span class="arrow" aria-hidden="true">→</span></a>
         <button type="button" class="text-link" data-gr-start>Race again</button>
       </div>
     </div>
@@ -549,7 +560,7 @@
     <div class="br-end" data-br-end hidden>
       <p class="pop-big">Morning. It's all done.</p>
       <p>One thing is waiting for you: a $140 refund to approve.</p>
-      <div class="pop-actions"><a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">Book a discovery call <span class="arrow" aria-hidden="true">↗</span></a><button type="button" class="text-link" data-br-again>Brew again</button></div>
+      <div class="pop-actions"><a class="btn" href="#contact" data-open-dialog="reach-me">Book a discovery call <span class="arrow" aria-hidden="true">→</span></a><button type="button" class="text-link" data-br-again>Brew again</button></div>
     </div>
   </div>
   <p class="pop-note">An illustration with sample numbers.</p>
@@ -579,7 +590,7 @@
       <p class="pr-decide" data-pr-line><b>To decide:</b> Thursday staffing fix? Price check on a second produce supplier?</p>
     </article>
   </div>
-  <div class="pop-actions pr-actions" data-pr-end hidden><a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">Book a discovery call <span class="arrow" aria-hidden="true">↗</span></a><button type="button" class="text-link" data-pr-again>Watch again</button></div>
+  <div class="pop-actions pr-actions" data-pr-end hidden><a class="btn" href="#contact" data-open-dialog="reach-me">Book a discovery call <span class="arrow" aria-hidden="true">→</span></a><button type="button" class="text-link" data-pr-again>Watch again</button></div>
   <p class="pop-note">An illustration with sample data.</p>
 </dialog>
 
@@ -617,7 +628,7 @@
       </li>
     </ol>
     <div class="pop-actions mm-end" data-mm-end hidden>
-      <a class="btn" href="https://cal.com/gerald-zingraf-ugk9rh/discovery-call" target="_blank" rel="noopener">Book a discovery call <span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="btn" href="#contact" data-open-dialog="reach-me">Book a discovery call <span class="arrow" aria-hidden="true">→</span></a>
       <button type="button" class="text-link" data-mm-again>Play again</button>
     </div>
   </div>
@@ -627,38 +638,38 @@
 <dialog class="pop contact" id="reach-me" aria-labelledby="rm-title">
   <button type="button" class="dialog-close" data-close aria-label="Close">×</button>
   <div class="pop-head">
-    <p class="mono-label">Say hello to Gerald</p>
-    <h2 id="rm-title">Text me. Or email me.</h2>
-    <p class="pop-sub">Tell me a little about your week and I'll get back to you the way you prefer. No sales team.</p>
+    <p class="mono-label">Say hello</p>
+    <h2 id="rm-title">Let's set up a call.</h2>
+    <p class="pop-sub">Tell us a little about your week and we'll send you some times. No sales team.</p>
   </div>
   <form class="rm-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="company" data-contact novalidate>
     <input type="hidden" name="form-name" value="contact">
     <p class="rm-trap" hidden><label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off"></label></p>
     <fieldset class="rm-via">
-      <legend>How do you want to talk?</legend>
+      <legend>How should we reach you?</legend>
       <label class="chip"><input type="radio" name="via" value="email" checked><span>Email me</span></label>
       <label class="chip"><input type="radio" name="via" value="text"><span>Text me</span></label>
     </fieldset>
     <label class="rm-label" for="rm-name">Your name</label>
     <input class="rm-input" id="rm-name" name="name" autocomplete="name" maxlength="80" required>
     <div data-via-field="text" hidden>
-      <label class="rm-label" for="rm-phone">Your mobile, so I can text back</label>
+      <label class="rm-label" for="rm-phone">Your mobile, so we can text back</label>
       <input class="rm-input" id="rm-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24">
       <label class="rm-consent"><input type="checkbox" name="sms_ok" value="yes"> <span>It's OK to text me back about Agent Atlas. Reply STOP any time.</span></label>
     </div>
     <div data-via-field="email">
-      <label class="rm-label" for="rm-email">Your email, so I can reply</label>
+      <label class="rm-label" for="rm-email">Your email, so we can reply</label>
       <input class="rm-input" id="rm-email" name="email" type="email" autocomplete="email" maxlength="120">
     </div>
     <label class="rm-label" for="rm-note">Your message <span>Optional</span></label>
     <input class="rm-input" id="rm-note" name="note" maxlength="300" placeholder="e.g. Scheduling and the weekly numbers eat my week">
     <p class="rm-error" role="alert" data-rm-error hidden></p>
-    <button type="submit" class="btn rm-send">Send it to me</button>
-    <p class="rm-fine">I only use this to reply to you. No lists, no spam. <a href="/privacy.html">Privacy</a></p>
+    <button type="submit" class="btn rm-send">Send it to us</button>
+    <p class="rm-fine">We only use this to reply to you. No lists, no spam. <a href="/privacy.html">Privacy</a></p>
   </form>
   <div class="pop-panel rm-done" data-rm-done hidden>
     <p class="pop-big">Got it.</p>
-    <p data-rm-done-text>I'll be in touch soon.</p>
+    <p data-rm-done-text>We'll be in touch soon.</p>
   </div>
 </dialog>
 
@@ -674,12 +685,12 @@
     </a>
     <nav aria-label="Footer">
       <a href="/privacy.html">Privacy</a>
-      <a href="mailto:gerald@agent-atlas.co">Contact</a>
+      <a href="#contact" data-open-dialog="reach-me">Contact</a>
     </nav>
   </div>
   <div class="foot-row">
     <p class="legal">Agent Atlas LLC · © <span data-year>2026</span></p>
-    <p class="mono-label">Early customers work with our founder.</p>
+    <p class="mono-label">Small on purpose.</p>
   </div>
 </footer>
 </body>

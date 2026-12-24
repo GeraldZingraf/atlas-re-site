@@ -766,8 +766,13 @@
 
   /* ---------- Buttons that open a pop-up directly (keyboard friendly) ---------- */
   document.querySelectorAll("[data-open-dialog]").forEach((b) => {
-    b.addEventListener("click", () => openDialog(b.dataset.openDialog));
+    b.addEventListener("click", (e) => { e.preventDefault(); openDialog(b.dataset.openDialog); });
   });
+  // Other pages link to "/#contact", which opens the contact form.
+  const openFromHash = () => { if (location.hash === "#contact") openDialog("reach-me"); };
+  window.addEventListener("hashchange", openFromHash);
+  // Wait until every pop-up is wired up below.
+  setTimeout(openFromHash, 0);
 
   /* ---------- Game: Hold up the world (catch and balance) ---------- */
   const ga = document.querySelector("[data-ga]");
@@ -1103,7 +1108,7 @@
     onClose["game-race"] = resetRace;
   }
 
-  /* ---------- "Text me. Or email me." ---------- */
+  /* ---------- The contact form ---------- */
   const contact = document.querySelector("[data-contact]");
   if (contact) {
     const dlg = contact.closest("dialog");
@@ -1126,12 +1131,12 @@
       if (name.length < 2) return fail("Please add your name.");
       if (via() === "text") {
         const digits = String(data.get("phone") || "").replace(/\D/g, "");
-        if (digits.length < 10) return fail("Please add a mobile number I can text back.");
-        if (!data.get("sms_ok")) return fail("Please tick the box so I'm allowed to text you.");
+        if (digits.length < 10) return fail("Please add a mobile number we can text back.");
+        if (!data.get("sms_ok")) return fail("Please tick the box so we're allowed to text you.");
         data.delete("email");
       } else {
         const email = String(data.get("email") || "").trim();
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail("Please add an email address I can reply to.");
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail("Please add an email address we can reply to.");
         data.delete("phone");
         data.delete("sms_ok");
       }
@@ -1144,10 +1149,10 @@
         });
         if (!res.ok) throw new Error(String(res.status));
         contact.hidden = true;
-        doneText.textContent = `Thanks, ${name.split(" ")[0]}. I'll ${via() === "text" ? "text" : "email"} you back soon.`;
+        doneText.textContent = `Thanks, ${name.split(" ")[0]}. We'll ${via() === "text" ? "text" : "email"} you back soon.`;
         done.hidden = false;
       } catch (_) {
-        fail("That didn't go through. Try again in a minute, or use the booking button instead.");
+        fail("That didn't go through. Try again in a minute.");
       } finally {
         send.disabled = false;
       }
