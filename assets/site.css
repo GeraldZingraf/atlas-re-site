@@ -331,7 +331,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 8px); }
   margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--faint);
   font: 400 30px/1 var(--serif); color: var(--brass);
 }
-.phase-cost small { font: 500 13px var(--sans); color: var(--muted); margin-left: 6px; }
+.phase-cost small { display: block; font: 500 13px/1.4 var(--sans); color: var(--muted); margin-top: 8px; }
 .phases-cta { margin-top: 32px; text-align: center; }
 .phases-cta .fine { margin-top: 14px; }
 
